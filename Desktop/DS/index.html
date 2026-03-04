@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Harshu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- name input modal -->
+    <div id="name-modal" class="modal">
+        <div class="modal-content">
+            <h2>What's your name?</h2>
+            <input type="text" id="name-input" placeholder="Enter your name">
+            <button id="name-submit">Go</button>
+        </div>
+    </div>
+
+    <!-- main container -->
+    <div id="main" class="hidden">
+        <!-- hero with cartoon and hearts -->
+        <div id="hero">
+            
+            <div class="kiss-container" id="kiss-container" title="Drag me">
+                <img id="kiss-img" src="image/cat.png" alt="kissing cats">
+                <div class="kiss-heart" aria-hidden="true">💞</div>
+            </div>
+            <h1 id="main-title">Happy Birthday Harshu</h1>
+            <div id="floating-hearts"></div>
+        </div>
+
+        <!-- message card showing heartfelt letter -->
+        <div id="message-card" class="hidden">
+            <p id="personal-msg">Dear harshuu, you bring light and laughter to everyone around you. Your presence is a gift I cherish every day; thank you for being uniquely you.</p>
+        </div>
+
+        <!-- gift section -->
+        <div id="gift-section" class="hidden">
+            <div id="gift-box">🎁</div>
+            <p style="margin-top:1rem;color:#d10068;font-size:clamp(0.9rem,2vw,1.1rem);">Click the gift to open</p>
+        </div>
+
+
+        <!-- sequential surprise modal -->
+        <div id="surprise-modal" class="modal surprise-modal hidden">
+            <div class="modal-content">
+                <div class="surprise-content">
+                    <div class="surprise-emoji">🎀</div>
+                    <div id="surprise-text">A little surprise...</div>
+                    <img id="surprise-photo" src="image/1 (1).jpeg" alt="surprise photo" class="hidden">
+                    <div id="scroll-hint" style="margin-top: 1rem; font-size: 0.9rem; color: #fe2b94; opacity: 0.8; display: none;">
+                        ⬇️ Scroll down to see our memories
+                    </div>
+                </div>
+                <div class="surprise-nav">
+                    <button id="surprise-prev" class="secondary">Prev</button>
+                    <button id="surprise-next">Next</button>
+                    <button id="surprise-close" class="secondary">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- photo album section -->
+        <div id="album-section" class="hidden">
+            <!-- 3D Rotating Carousel -->
+            <div id="carousel-3d-wrapper">
+                <div id="carousel-3d" class="carousel-3d">
+                    <div class="carousel-item" style="background-image:url('image/1 (3).jpeg')"></div>
+                    <div class="carousel-item" style="background-image:url('image/1 (1).jpeg')"></div>
+                    <div class="carousel-item" style="background-image:url('image/1 (2).jpeg')"></div>
+                    <div class="carousel-item" style="background-image:url('image/1 (5).jpeg')"></div>
+                    <div class="carousel-item" style="background-image:url('image/1 (4).jpeg')"></div>
+                    <div class="carousel-item" style="background-image:url('image/1 (7).jpeg')"></div>
+                </div>
+            </div>
+            <div id="album-caption">
+                <p>Our Beautiful Memories Together ✨</p>
+                <p style="font-size: clamp(0.9rem, 2vw, 1rem); margin-top: 0.5rem; opacity: 0.85;">Enjoy the song and our memories</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- final message popup -->
+    <div id="final-popup" class="modal hidden">
+        <div class="modal-content">
+            <p>Today is all about you Harshuu Fharshuu 💖</p>
+        </div>
+    </div>
+
+    <!-- hidden audio for birthday song -->
+    <audio id="birthday-audio" src="audio/Happy Happy Birthday!  I Wish You a Very Very Happy Birthday!!!.mp3
+    
+    
+    
+    " preload="auto"></audio>
+
+    <footer>Made with ❤️ just for you Harshu – From shryy</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
